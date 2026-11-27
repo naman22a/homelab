@@ -5,12 +5,12 @@
 
   roles:
       - docker
-      - k3s
-      - helm
+      # - k3s
+      # - helm
       - tailscale
       - cloudflared
       - ufw
-      - argocd
+      # - argocd
       - github_runner
 
       - samba
